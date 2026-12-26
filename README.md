@@ -19,18 +19,30 @@ I focus on understanding how a process works end to end, then building tools tha
 
 **Software Developer, Tech Magify** · October 2025 to present
 
-- Zoho Creator and Zoho Analytics applications
-- Finance automations and CRM workflows
-- API integrations
+- Build Zoho Creator applications with Deluge, workflows, blueprints, and multi-level approvals
+- Write Zoho Analytics query tables and SQL reports for profit and loss, project costing, and provisions
+- Automate month-end finance processing, including Zoho Books journal entries and reversals
+- Connect Zoho with external systems through REST APIs and OAuth, including Microsoft Graph
 
 **Salesforce Developer Intern, Intellipaat** · April to September 2025
 
-- Features built with Apex, Lightning Web Components, Visualforce, Flows, and Process Builder
-- APIs, data migration, and dashboards
+- Built features with Apex, Lightning Web Components, Visualforce, Flows, and Process Builder
+- Worked on REST and SOAP integrations, data migration, reports, and dashboards
+
+**Project Engineer, APJ Engineers** · January 2022 to March 2025
+
+- Defined project specifications and tracked project finances in Zoho Books
+- Planned schedules and led on-site client coordination, with a 95% on-time delivery rate
 
 ## Projects
 
-**[Salesforce projects](https://github.com/MruneshB/My-Projects)**
+**Zoho**
+
+- **Project costing product:** estimate, budget, plan, and actuals tracking with three-level approvals and record versioning
+- **Month-end provision engine:** compares sales and purchase order settlements, then posts and reverses Zoho Books journals
+- **Directory sync:** keeps Zoho People users and reporting managers in step with Microsoft Entra ID
+
+**[Salesforce](https://github.com/MruneshB/My-Projects)**
 
 - Developer: [Event Management App](https://github.com/MruneshB/My-Projects/tree/main/Developer%20Projects/Event%20Management%20App) and [Leave Tracker App](https://github.com/MruneshB/My-Projects/tree/main/Developer%20Projects/Leave%20Tracker%20App)
 - Admin: [StationInfo](https://github.com/MruneshB/My-Projects/tree/main/Admin%20Projects/StationInfo) and [University](https://github.com/MruneshB/My-Projects/tree/main/Admin%20Projects/University)
@@ -58,11 +70,21 @@ I focus on understanding how a process works end to end, then building tools tha
   </tr>
 </table>
 
+**Zoho:** Creator, Analytics, Books, CRM, People, Projects, Recruit, Cliq, Flow
+
+**Integration:** REST APIs, OAuth, JSON, Microsoft Graph, Postman
+
 ## Certifications
 
-<table align="center">
-  <tr>
-    <td align="center" width="360"><img src="./assets/salesforce-platform-administrator.png" width="130" alt="Salesforce Certified Platform Administrator badge"><br><b>Platform Administrator</b><br>Salesforce Certified · January 2025</td>
-    <td align="center" width="360"><img src="./assets/salesforce-platform-developer-i.png" width="130" alt="Salesforce Certified Platform Developer I badge"><br><b>Platform Developer I</b><br>Salesforce Certified · March 2025</td>
-  </tr>
-</table>
+- **Salesforce Certified Platform Administrator** · January 2025
+- **Salesforce Certified Platform Developer I** · March 2025
+- **Salesforce Master Certification** · Intellipaat
+- **SQL and Relational Databases** · Coursera
+- **HTML, CSS & JavaScript** · Coursera
+
+Also earned more than 50 Trailhead badges and multiple Superbadges.
+
+## Education
+
+**Bachelor of Engineering, Mechanical** · June 2017 to May 2021<br>
+Anjuman-I-Islam's Kalsekar Technical Campus, Panvel, India
