@@ -4,6 +4,8 @@
 </picture>
 
 <p align="center">
+  <a href="https://mruneshb.github.io/mrunesh-portfolio/"><b>Portfolio</b></a>
+  &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/mrunesh-babar"><b>LinkedIn</b></a>
   &nbsp;·&nbsp;
   <a href="mailto:mruneshbabar7@gmail.com"><b>mruneshbabar7@gmail.com</b></a>
@@ -47,7 +49,7 @@ I focus on understanding how a process works end to end, then building tools tha
 - Developer: [Event Management App](https://github.com/MruneshB/My-Projects/tree/main/Developer%20Projects/Event%20Management%20App) and [Leave Tracker App](https://github.com/MruneshB/My-Projects/tree/main/Developer%20Projects/Leave%20Tracker%20App)
 - Admin: [StationInfo](https://github.com/MruneshB/My-Projects/tree/main/Admin%20Projects/StationInfo) and [University](https://github.com/MruneshB/My-Projects/tree/main/Admin%20Projects/University)
 
-**[Portfolio website](https://github.com/MruneshB/mrunesh-portfolio)**, built with HTML and CSS
+**[Portfolio website](https://mruneshb.github.io/mrunesh-portfolio/)**, built with HTML and CSS ([code](https://github.com/MruneshB/mrunesh-portfolio))
 
 ## Skills
 
