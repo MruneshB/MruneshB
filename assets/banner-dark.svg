@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" role="img" aria-label="Mrunesh Babar, Software Developer, Zoho and Salesforce">
+  <rect x="1" y="1" width="1198" height="318" rx="18" fill="#171716" stroke="#393834" stroke-width="2"/>
+  <g font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif">
+    <text x="64" y="84" font-size="18" letter-spacing="3" fill="#aaa69d">SOFTWARE DEVELOPER · ZOHO · SALESFORCE</text>
+    <text x="60" y="176" font-size="80" font-weight="800" letter-spacing="-3" fill="#eee9df">Mrunesh <tspan fill="#f07855">Babar</tspan></text>
+    <text x="64" y="240" font-size="28" fill="#eee9df">Building business tools that make work flow.</text>
+  </g>
+  <g fill="none" stroke="#f07855" stroke-width="3">
+    <path d="M930 96h70a20 20 0 0 1 20 20v88a20 20 0 0 0 20 20h50M930 160h160M930 224h70a20 20 0 0 0 20-20v-88a20 20 0 0 1 20-20h50" opacity=".45"/>
+    <g fill="#1e1e1c"><circle cx="918" cy="96" r="12"/><circle cx="918" cy="160" r="12"/><circle cx="918" cy="224" r="12"/><circle cx="1102" cy="96" r="12"/><circle cx="1102" cy="160" r="12"/><circle cx="1102" cy="224" r="12"/></g>
+    <circle cx="1020" cy="160" r="22" fill="#f07855"/>
+  </g>
+</svg>
