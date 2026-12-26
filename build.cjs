@@ -8,10 +8,10 @@ const THEMES = {
 const SANS = `'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif`;
 const MONO = `Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace`;
 const LINKS = {
-  portfolio: 'https://mruneshb.github.io/mrunesh-portfolio/',
+  portfolio: 'https://mruneshb.github.io/Portfolio/',
   linkedin: 'https://www.linkedin.com/in/mrunesh-babar',
   email: 'mailto:mruneshbabar7@gmail.com',
-  repo: 'https://github.com/MruneshB/My-Projects',
+  repo: 'https://github.com/MruneshB/Projects',
 };
 LINKS.event = LINKS.repo + '/tree/main/Developer%20Projects/Event%20Management%20App';
 LINKS.leave = LINKS.repo + '/tree/main/Developer%20Projects/Leave%20Tracker%20App';
@@ -230,7 +230,7 @@ ${JOBS.map(j => `**${j.role}, ${j.org}** (${j.date})\n\n${li(j.pts)}`).join('\n\
 
 ${li(PROJECTS.map(p => `**${p.name}:** ${p.text}`))}
 - **Salesforce:** [Event Management App](${LINKS.event}), [Leave Tracker App](${LINKS.leave}), [more projects](${LINKS.repo})
-- **Portfolio website:** [live site](${LINKS.portfolio}), [code](https://github.com/MruneshB/mrunesh-portfolio)
+- **Portfolio website:** [live site](${LINKS.portfolio}), [code](https://github.com/MruneshB/Portfolio)
 
 ### Skills
 
