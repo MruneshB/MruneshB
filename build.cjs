@@ -13,8 +13,22 @@ const LINKS = {
   email: 'mailto:mruneshbabar7@gmail.com',
   repo: 'https://github.com/MruneshB/Projects',
 };
-LINKS.event = LINKS.repo + '/tree/main/Developer%20Projects/Event%20Management%20App';
-LINKS.leave = LINKS.repo + '/tree/main/Developer%20Projects/Leave%20Tracker%20App';
+LINKS.event = LINKS.repo + '/tree/main/Salesforce%20Projects/Developer%20Projects/Event%20Management%20App';
+LINKS.leave = LINKS.repo + '/tree/main/Salesforce%20Projects/Developer%20Projects/Leave%20Tracker%20App';
+const PAGES = 'https://mruneshb.github.io/Projects/', TREE = LINKS.repo + '/tree/main/';
+// Projects in the public repository. `live` is a path on GitHub Pages; without it the card opens the code.
+const BUILT = [
+  { id: 'solar', name: 'Solar Desk', sub: 'Salesforce LWC, Sales and Service Cloud', path: 'Salesforce%20Projects/Solar%20Desk', live: 'demo/', text: 'Quote, installation and support screens for a solar installer, with an Agentforce design.' },
+  { id: 'trust', name: 'Trust Ledger', sub: 'Zoho Catalyst, Zoho Books, React', path: 'Zoho%20Projects/Trust%20Ledger', live: 'demo/', text: 'Statutory Balance Sheet and Income & Expenditure reports built from Zoho Books balances.' },
+  { id: 'pause', name: 'Pause', sub: 'Flutter screen-time warning app', path: 'Flutter%20Projects/Pause', live: 'demo/', text: 'Warns before and at a daily app limit. Web demo in a phone frame, plus an Android build.' },
+  { id: 'keyline', name: 'Keyline K60', sub: 'React and Three.js 3D product page', path: 'React%20Projects/Keyline%20K60', live: 'demo/', text: 'A keyboard that turns and comes apart as you scroll, with a live colour picker.' },
+  { id: 'lumen', name: 'Lumen House', sub: 'React scroll-in villa tour', path: 'React%20Projects/Lumen%20House', live: 'demo/', text: 'A ray-traced villa walk-through that plays on any phone, by day or by night.' },
+  { id: 'portfolio3d', name: '3D Portfolio', sub: 'React scroll-animated portfolio', path: 'React%20Projects/3D%20Portfolio', live: 'demo/', text: 'A one-page portfolio with a 3D shape that follows the scroll.' },
+  { id: 'wayfare', name: 'Wayfare', sub: 'Travel booking in HTML, CSS and JS', path: 'Front%20End%20Projects/Wayfare', live: '', text: 'Search, trip planner, currency switcher and booking form with no framework.' },
+  { id: 'expense', name: 'Expense Desk', sub: 'Python, FastAPI approval tracker', path: 'Python%20Projects/Expense%20Desk', text: 'Expense claims with two-stage approval, roles and month-end close, all in Python.' },
+  { id: 'stockroom', name: 'Stockroom', sub: 'PostgreSQL inventory database', path: 'SQL%20Projects/Stockroom', text: 'Stock ledger, no-oversell rules, reordering and ten analytical reports in SQL.' },
+];
+BUILT.forEach(p => { p.code = TREE + p.path; p.href = p.live === undefined ? p.code : PAGES + p.path + '/' + p.live; });
 
 const ABOUT = [
   'I turn business requirements into reliable applications and automations across Zoho and Salesforce.',
@@ -32,7 +46,7 @@ const PROJECTS = [
   { name: 'Directory sync', art: 'sync', text: 'Keeps users and reporting managers in step across both systems.', tags: 'People, Microsoft Graph' },
 ];
 const ICONS = [['Deluge', 'deluge.png'], ['Apex', 'salesforce.svg'], ['SQL', 'database.svg'], ['Python', 'python.svg'], ['React', 'react.svg'], ['Flutter', 'flutter.svg'], ['JavaScript', 'javascript.svg'], ['HTML', 'html5.svg'], ['CSS', 'css3.svg'], ['Canva', 'canva.svg'], ['Git', 'git.svg'], ['GitHub', 'github']];
-const ZOHO = ['Creator', 'Analytics', 'Books', 'CRM', 'People', 'Projects', 'Recruit', 'Cliq', 'Flow'];
+const ZOHO = ['Creator', 'Catalyst', 'Analytics', 'Books', 'CRM', 'People', 'Projects', 'Recruit', 'Cliq', 'Flow'];
 const INTEGRATION = ['REST APIs', 'OAuth', 'JSON', 'Microsoft Graph', 'Postman'];
 const CERTS = [['Salesforce Certified Platform Administrator', 'January 2025'], ['Salesforce Certified Platform Developer I', 'March 2025'], ['Salesforce Master Certification', 'Intellipaat'], ['SQL and Relational Databases', 'Coursera'], ['HTML, CSS & JavaScript', 'Coursera']];
 
@@ -178,7 +192,15 @@ Object.assign(cards, {
   'button-portfolio': button('Portfolio', true), 'button-linkedin': button('LinkedIn'), 'button-email': button('Email'),
   'link-event': linkCard('Event Management App', 'Salesforce, Apex and LWC'), 'link-leave': linkCard('Leave Tracker App', 'Salesforce, Apex and LWC'),
   'link-portfolio': linkCard('Portfolio website', 'Built with HTML and CSS'), 'link-salesforce': linkCard('More Salesforce work', 'StationInfo and University'),
+  built(c, sm) {
+    const W = sm ? 360 : 900, x = sm ? 24 : 40;
+    let b = title(x, sm ? 46 : 64, 'Projects you can open', c, sm);
+    const [g, y] = para(x, sm ? 76 : 100, 'Each one has a live demo or run steps, and a README that explains the business problem, the solution and how it works.', W - 2 * x, sm ? 14.5 : 18, c.muted);
+    return svg(W, y + (sm ? 0 : 4), c, 'Projects you can open. Each one has a live demo or run steps, and a README that explains the business problem, the solution and how it works.', b + g);
+  },
 });
+BUILT.forEach(p => { cards['link-' + p.id] = linkCard(p.name, p.sub); });
+cards['link-all'] = linkCard('All projects', 'Code, READMEs and guides');
 
 fs.mkdirSync(here('ui'), { recursive: true });
 const alts = {};
@@ -211,6 +233,13 @@ ${a(LINKS.portfolio, 'link-portfolio', '49%')}
 ${a(LINKS.repo, 'link-salesforce', '49%')}
 </p>
 
+${pic('built')}
+
+<p align="center">
+${BUILT.map(p => a(p.href, 'link-' + p.id, '49%')).join('\n')}
+<a href="${LINKS.repo}">${pic('link-all', '49%')}</a>
+</p>
+
 ${pic('skills')}
 
 ${pic('credentials')}
@@ -231,6 +260,11 @@ ${JOBS.map(j => `**${j.role}, ${j.org}** (${j.date})\n\n${li(j.pts)}`).join('\n\
 ${li(PROJECTS.map(p => `**${p.name}:** ${p.text}`))}
 - **Salesforce:** [Event Management App](${LINKS.event}), [Leave Tracker App](${LINKS.leave}), [more projects](${LINKS.repo})
 - **Portfolio website:** [live site](${LINKS.portfolio}), [code](https://github.com/MruneshB/Portfolio)
+
+### Projects you can open
+
+${li(BUILT.map(p => `**${p.name}:** ${p.text} ${p.live === undefined ? `[Code and run steps](${p.code})` : `[Live demo](${p.href}), [code](${p.code})`}`))}
+- **Platform guides:** [Zoho Books](${TREE}Zoho%20Projects/Trust%20Ledger/docs/zoho-books-guide.md), [Zoho Catalyst](${TREE}Zoho%20Projects/Trust%20Ledger/docs/zoho-catalyst-guide.md), [Sales Cloud](${TREE}Salesforce%20Projects/Solar%20Desk/docs/sales-cloud-guide.md), [Service Cloud](${TREE}Salesforce%20Projects/Solar%20Desk/docs/service-cloud-guide.md), [Lightning Web Components](${TREE}Salesforce%20Projects/Solar%20Desk/docs/lwc-guide.md), [Agentforce](${TREE}Salesforce%20Projects/Solar%20Desk/docs/agentforce-guide.md)
 
 ### Skills
 
