@@ -10,7 +10,6 @@ const MONO = `Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace`;
 const LINKS = {
   portfolio: 'https://mruneshb.github.io/Portfolio/',
   linkedin: 'https://www.linkedin.com/in/mrunesh-babar',
-  email: 'mailto:mruneshbabar7@gmail.com',
   repo: 'https://github.com/MruneshB/Projects',
 };
 LINKS.event = LINKS.repo + '/tree/main/Salesforce%20Projects/Developer%20Projects/Event%20Management%20App';
@@ -189,7 +188,7 @@ const linkCard = (name, sub) => (c, sm) => {
   return svg(w, h, c, `${name}. ${sub}`, b, { r: 12 });
 };
 Object.assign(cards, {
-  'button-portfolio': button('Portfolio', true), 'button-linkedin': button('LinkedIn'), 'button-email': button('Email'),
+  'button-portfolio': button('Portfolio', true), 'button-linkedin': button('LinkedIn'),
   'link-event': linkCard('Event Management App', 'Salesforce, Apex and LWC'), 'link-leave': linkCard('Leave Tracker App', 'Salesforce, Apex and LWC'),
   'link-portfolio': linkCard('Portfolio website', 'Built with HTML and CSS'), 'link-salesforce': linkCard('More Salesforce work', 'StationInfo and University'),
   built(c, sm) {
@@ -217,7 +216,6 @@ ${pic('hero')}
 <p align="center">
 ${a(LINKS.portfolio, 'button-portfolio', '32%')}
 ${a(LINKS.linkedin, 'button-linkedin', '32%')}
-${a(LINKS.email, 'button-email', '32%')}
 </p>
 
 ${pic('about')}
@@ -281,7 +279,7 @@ Anjuman-I-Islam's Kalsekar Technical Campus, Panvel, India
 
 ### Contact
 
-[mruneshbabar7@gmail.com](${LINKS.email}) or [LinkedIn](${LINKS.linkedin})
+[LinkedIn](${LINKS.linkedin})
 
 </details>
 `);

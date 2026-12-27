@@ -4,7 +4,6 @@
 <p align="center">
 <a href="https://mruneshb.github.io/Portfolio/"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./ui/button-portfolio-dark-sm.svg"><source media="(max-width: 600px)" srcset="./ui/button-portfolio-light-sm.svg"><source media="(prefers-color-scheme: dark)" srcset="./ui/button-portfolio-dark.svg"><img src="./ui/button-portfolio-light.svg" width="32%" alt="Portfolio"></picture></a>
 <a href="https://www.linkedin.com/in/mrunesh-babar"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./ui/button-linkedin-dark-sm.svg"><source media="(max-width: 600px)" srcset="./ui/button-linkedin-light-sm.svg"><source media="(prefers-color-scheme: dark)" srcset="./ui/button-linkedin-dark.svg"><img src="./ui/button-linkedin-light.svg" width="32%" alt="LinkedIn"></picture></a>
-<a href="mailto:mruneshbabar7@gmail.com"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./ui/button-email-dark-sm.svg"><source media="(max-width: 600px)" srcset="./ui/button-email-light-sm.svg"><source media="(prefers-color-scheme: dark)" srcset="./ui/button-email-dark.svg"><img src="./ui/button-email-light.svg" width="32%" alt="Email"></picture></a>
 </p>
 
 <picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./ui/about-dark-sm.svg"><source media="(max-width: 600px)" srcset="./ui/about-light-sm.svg"><source media="(prefers-color-scheme: dark)" srcset="./ui/about-dark.svg"><img src="./ui/about-light.svg" width="100%" alt="About me. I turn business requirements into reliable applications and automations across Zoho and Salesforce. I start with how a process works end to end, then build tools that make it clearer and easier to manage."></picture>
@@ -109,6 +108,6 @@ Anjuman-I-Islam's Kalsekar Technical Campus, Panvel, India
 
 ### Contact
 
-[mruneshbabar7@gmail.com](mailto:mruneshbabar7@gmail.com) or [LinkedIn](https://www.linkedin.com/in/mrunesh-babar)
+[LinkedIn](https://www.linkedin.com/in/mrunesh-babar)
 
 </details>
